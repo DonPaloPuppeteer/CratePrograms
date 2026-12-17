@@ -1,0 +1,53 @@
+{
+  "schema": 1,
+  "name": "The Crate Vault",
+  "tagline": "Los programas de The Crate Vault",
+  "repo": "https://github.com/DonPaloPuppeteer/CratePrograms",
+  "apps": [
+    {
+      "id": "crate-vector",
+      "name": "Crate Vector",
+      "tagline": "Diseñador de gráficos vectoriales",
+      "description": "Ilustraciones, logos y diseños que escalan sin perder calidad.",
+      "version": "1.0.0",
+      "logo": "logos/crate-vector.png",
+      "accent": "#2d9cf0",
+      "exe": "Crate Vector.exe",
+      "download": {
+        "url": "https://github.com/DonPaloPuppeteer/CratePrograms/releases/download/crate/Crate.Vector.1-0.zip",
+        "size": 157991402,
+        "sha256": "4ca75b6e063811ffce7a69da202d3e4e600a9ca257d48bc9e46444c1a17d28e9"
+      }
+    },
+    {
+      "id": "crate-audio",
+      "name": "Crate Audio",
+      "tagline": "Editor de audio",
+      "description": "Un editor de audio simple y directo.",
+      "version": "1.0.0",
+      "logo": "logos/crate-audio.png",
+      "accent": "#b64fb6",
+      "exe": "Crate Audio.exe",
+      "download": {
+        "url": "https://github.com/DonPaloPuppeteer/CratePrograms/releases/download/crate/CrateAudio-1_0-Windows.zip",
+        "size": 125369066,
+        "sha256": "25989fa5406d4f0f55b1908dd61816958d8e8e89623f9ced57a012e84ca03051"
+      }
+    },
+    {
+      "id": "crate-music",
+      "name": "Crate Music",
+      "tagline": "Creación musical",
+      "description": "Crea música con soporte para MIDI, SoundFonts y archivos FLP.",
+      "version": "1.0.0",
+      "logo": "logos/crate-music.png",
+      "accent": "#f6a82c",
+      "exe": "Crate Music.exe",
+      "download": {
+        "url": "https://github.com/DonPaloPuppeteer/CratePrograms/releases/download/crate/CrateMusic-1.0-Windows.zip",
+        "size": 114588585,
+        "sha256": "1ba96a20470d457dfa43b2a0394bc94c6634ab46092b1ae4d9bcf9c9fa4f27f0"
+      }
+    }
+  ]
+}
